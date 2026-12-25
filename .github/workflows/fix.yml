@@ -1,0 +1,25 @@
+name: Fix plugins.json
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: builds
+          fetch-depth: 0
+
+      - name: Pulihkan dan perbaiki alamat
+        run: |
+          git show 62149ea:plugins.json | sed 's#iReeEz/Mbuh#iReeEz/Tahu#g' > plugins.json
+          jq -e 'length == 77' plugins.json
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git commit -am "Fix plugins.json"
+          git push origin HEAD:builds
