@@ -181,7 +181,7 @@ jobs:
 
           
           echo "Purging plugin index..."
-          curl -s "https://purge.jsdelivr.net/gh/iReeAe/Mbuh@builds/plugins.json"
+          curl -s "https://purge.jsdelivr.net/gh/iReeEz/Tahu@builds/plugins.json"
           echo ""
           
           # Purge SEMUA file cs3 yang ada di builds branch agar tidak ada stale cache
@@ -189,7 +189,7 @@ jobs:
           for cs3file in $(git ls-files "*.cs3"); do
             clean=$(basename "$cs3file")
             echo "Purging: $clean"
-            curl -s "https://purge.jsdelivr.net/gh/iReeAe/Mbuh@builds/$clean"
+            curl -s "https://purge.jsdelivr.net/gh/iReeEz/Tahu@builds/$clean"
             echo ""
           done
           
