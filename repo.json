@@ -1,9 +1,9 @@
 {
-  "name": "Mbuh",
+  "name": "Tahu",
   "description": "Test",
-  "iconUrl": "https://raw.githubusercontent.com/iReeEz/Mbuh/main/Raven_X%20Logo.png",
+  "iconUrl": "https://raw.githubusercontent.com/iReeEz/Tahu/main/Raven_X%20Logo.png",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/iReeEz/Mbuh/builds/plugins.json"
+    "https://raw.githubusercontent.com/iReeEz/Tahu/builds/plugins.json"
   ]
 }
